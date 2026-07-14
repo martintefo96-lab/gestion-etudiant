@@ -31,7 +31,10 @@ header{
 .btn-danger   { background: #c0392b; color: #fff; }
 .btn-danger:hover   { background: #922b21; }
 .btn-secondary{ background: #6c757d; color: #fff; }
+.btn-bulletin{ background: #010f1b; color: #faf3f3; }
 .btn-secondary:hover{ background: #545b62; }
+.btn-bulletin:hover{ background: #545b62; }
+
  
 /* ── Tableau ─────────────────────────────────── */
 table { width: 100%; border-collapse: collapse; background: #fff;

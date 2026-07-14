@@ -20,3 +20,17 @@ INSERT INTO etudiants (matricule, nom, prenom, email, filiere, niveau) VALUES
 ('GIN2024001', 'Kamga', 'Paul', 'paul.kamga@iut.cm', 'Génie Informatique', 'GIN I'),
 ('GIN2024002', 'Foko', 'Alice', 'alice.foko@iut.cm', 'Génie Informatique', 'GIN I'),
 ('GIN2024003', 'Mbarga', 'Jean', 'jean.mbarga@iut.cm', 'Génie Informatique', 'GIN II');
+
+CREATE TABLE IF NOT EXISTS notes (
+    id         INT AUTO_INCREMENT PRIMARY KEY,
+    etudiants_id INT NOT NULL,
+    matiere VARCHAR(50) NOT NULL,
+    note DECIMAL(5,2) NOT NULL,
+    FOREING KEY (etudiants_id) REFERENCES etudiants(id) on delete cascade
+);
+--donnees texte
+INSERT INTO notes (etudiants_id,matiere,note ) VALUES
+(1,'algorithmique',14.5),
+(1,'base de donnees',12.0),
+(2,'algorithmique',16.5),
+(2,'base de donnees',15.5)

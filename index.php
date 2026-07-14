@@ -35,10 +35,10 @@ $titre_page="liste des etudiants parcours GIN";
 // index.php
 require_once 'config/database.php';
  
-$pdo    = getConnection();
-$titre  = 'Liste des Étudiants';
-$search = trim($_GET['search'] ?? '');
-$msg    = $_GET['msg'] ?? '';
+// $pdo    = getConnection();
+// $titre  = 'Liste des Étudiants';
+// $search = trim($_GET['search'] ?? '');
+// $msg    = $_GET['msg'] ?? '';
   
 // Requête avec ou sans recherche
 // if ($search !== '') {
@@ -103,6 +103,7 @@ require 'includes/header.php';
                     <a href="supprimer.php?id=<?= $e['id'] ?>"
                        class="btn btn-danger"
                        onclick="return confirm('Supprimer cet étudiant ?')">Supprimer</a>
+                    <a href="bulletin.php?id=<?=$e['id']?>" class="btn btn-bulletin btn-sm ">bulletin</a>
                 </td>
             </tr>
         <?php endforeach; ?>
