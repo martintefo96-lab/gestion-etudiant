@@ -29,7 +29,8 @@ require_once 'includes/header.php';
     <div class="page-header">
         <h1>bulletin de notes .<?= htmlspecialchars($etudiant['nom'])?> .<?= htmlspecialchars($etudiant['prenom']) ?></h1>
         <p>niveau : <?=htmlspecialchars($etudiant['niveau'])?></p>
-    </div>    
+    </div> 
+   <a href="ajouter2.php?id=<?=$etudiant['id']?>"class="btn btn-primary">alimenter en note </a>
     <table class="table table-bordered table-striped">
         <thead>
             <tr>
