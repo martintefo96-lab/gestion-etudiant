@@ -24,7 +24,7 @@ INSERT INTO etudiants (matricule, nom, prenom, email, filiere, niveau) VALUES
 CREATE TABLE IF NOT EXISTS notes (
     id         INT AUTO_INCREMENT PRIMARY KEY,
     etudiants_id INT NOT NULL,
-    matiere VARCHAR(50) NOT NULL,
+    matiere VARCHAR(50) UNIQUE NOT NULL,
     note DECIMAL(5,2) NOT NULL,
     FOREING KEY (etudiants_id) REFERENCES etudiants(id) on delete cascade
 );
