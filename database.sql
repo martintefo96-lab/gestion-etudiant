@@ -34,3 +34,21 @@ INSERT INTO notes (etudiants_id,matiere,note ) VALUES
 (1,'base de donnees',12.0),
 (2,'algorithmique',16.5),
 (2,'base de donnees',15.5)
+
+
+CREATE TABLE IF NOT EXISTS enseignant (
+    id         INT AUTO_INCREMENT PRIMARY KEY,
+    nom        VARCHAR(100) NOT NULL,
+    prenom     VARCHAR(100) NOT NULL,
+    password    VARCHAR(255) NOT NULL,
+    email      VARCHAR(150) UNIQUE NOT NULL,
+    departement    VARCHAR(80) NOT NULL DEFAULT 'GIN',
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+INSERT INTO enseignant (nom,prenom,password,email,departement ) VALUES
+('kani','jean',123456,'kani@gmail.com')
+('kanii','jean',123456,'kanii@gmail.com')
+('kai','jean',123456,'kai@gmail.com')
+('kan','jean',123456,'kan@gmail.com')
+('kanie','jean',123456,'kanie@gmail.com')
+('kaniee','jean',123456,'kaniee@gmail.com')
