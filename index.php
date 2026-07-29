@@ -6,7 +6,11 @@ $pdo    = getConnection();
 $titre  = 'Liste des Étudiants';
 $search = trim($_GET['search'] ?? '');
 $msg    = $_GET['msg'] ?? '';
-$role    = $_POST['password'] ?? '';
+// $role    = $_POST['password'] ?? '';
+if (!isset($_SESSION['enseignant'])){
+    header('location: login.php');
+    exit;
+}
  
 // Requête avec ou sans recherche
 if ($search !== '') {
