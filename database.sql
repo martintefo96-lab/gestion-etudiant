@@ -46,9 +46,9 @@ CREATE TABLE IF NOT EXISTS enseignant (
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP
 );
 INSERT INTO enseignant (nom,prenom,password,email,departement ) VALUES
-('kani','jean',123456,'kani@gmail.com')
-('kanii','jean',123456,'kanii@gmail.com')
-('kai','jean',123456,'kai@gmail.com')
-('kan','jean',123456,'kan@gmail.com')
-('kanie','jean',123456,'kanie@gmail.com')
-('kaniee','jean',123456,'kaniee@gmail.com')
+('kani','jean',$2y$10$/jjAANRGFKRt62zESTXd3ucdibebXBnGqT7IwOxWDjtkfZzghyEFy,'kani@gmail.com'),
+('kanii','jean',$2y$10$/jjAANRGFKRt62zESTXd3ucdibebXBnGqT7IwOxWDjtkfZzghyEFy,'kanii@gmail.com'),
+('kai','jean',$2y$10$/jjAANRGFKRt62zESTXd3ucdibebXBnGqT7IwOxWDjtkfZzghyEFy,'kai@gmail.com'),
+('kan','jean',$2y$10$/jjAANRGFKRt62zESTXd3ucdibebXBnGqT7IwOxWDjtkfZzghyEFy,'kan@gmail.com'),
+('kanie','jean',$2y$10$/jjAANRGFKRt62zESTXd3ucdibebXBnGqT7IwOxWDjtkfZzghyEFy,'kanie@gmail.com'),
+('kaniee','jean',$2y$10$/jjAANRGFKRt62zESTXd3ucdibebXBnGqT7IwOxWDjtkfZzghyEFy,'kaniee@gmail.com')

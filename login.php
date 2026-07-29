@@ -23,7 +23,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $stmt=$pdo->prepare("select * from enseignant where email=:email");
         $stmt->execute([':email'=>$email]);
         $enseignant=$stmt->fetch();
-        
+        // if ($enseignant['password']='123456'){
+        //     header('Location: index.php');
+        // }
 
         if ($enseignant && password_verify($password, $enseignant['password'])) {
             // Connexion réussie
@@ -63,6 +65,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <form method="POST">
         <input type="email" name="email" placeholder="Email" value="<?= htmlspecialchars($email ?? '') ?>">
         <input type="password" name="password" placeholder="Mot de passe">
+        
+        <select name="role" placeholder="role" id="">
+            <option value="admin">admin</option>
+            <option value="eleve">eleve</option>
+            
+        </select>
         <button type="submit">Se connecter</button>
     </form>
 </div>
